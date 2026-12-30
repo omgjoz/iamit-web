@@ -72,6 +72,10 @@ button:disabled{opacity:.5;cursor:not-allowed}
     if (html.includes("</head>")) {
       html = html.replace("</head>", function () { return layout + "</head>"; });
     }
+    var layout = '<link rel="stylesheet" id="barracuda-layout" href="/barracuda/layout.css?v=8b868717c32b">';
+    if (html.includes("</head>")) {
+      html = html.replace("</head>", function () { return layout + "</head>"; });
+    }
     document.open();
     document.write(html);
     document.close();

@@ -306,3 +306,12 @@ details{margin-top:16px}
  #capital .capital{min-width:600px}
  #capital .capital th:nth-child(2),#capital .capital td:nth-child(2){min-width:150px}
 }
+
+/* Give the mobile sort control enough room to show its full label. */
+@media(max-width:720px){
+ #panel-inputs .toolbar>.inline{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #panel-inputs #inputs-filter{grid-column:1;grid-row:1}
+ #panel-inputs #inputs-reset{grid-column:2;grid-row:1;justify-self:stretch;width:100%}
+ #panel-inputs #inputs-sort{grid-column:1/-1;grid-row:2}
+ #panel-inputs #inputs-edited{grid-column:1/-1;grid-row:3;font-size:12px}
+}
