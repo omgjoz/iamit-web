@@ -68,6 +68,10 @@ button:disabled{opacity:.5;cursor:not-allowed}
   var msg = document.getElementById("pin-msg");
 
   function mountApp(html) {
+    var layout = '<link rel="stylesheet" id="barracuda-layout" href="/barracuda/layout.css?v=7fffa54d1a56">';
+    if (html.includes("</head>")) {
+      html = html.replace("</head>", function () { return layout + "</head>"; });
+    }
     document.open();
     document.write(html);
     document.close();
